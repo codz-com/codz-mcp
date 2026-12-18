@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/plugin.schema.json",
+  "name": "codz",
+  "version": "1.0.0",
+  "description": "Connect AI coding agents to Codz documentation, synced usage, cloud issue trackers, Cloud machines, and webhooks.",
+  "homepage": "https://codz.com",
+  "repository": "https://github.com/codz-com/codz-mcp",
+  "mcpServers": {
+    "codz": {
+      "type": "streamable-http",
+      "url": "https://codz.com/api/mcp"
+    },
+    "codz-docs": {
+      "type": "streamable-http",
+      "url": "https://codz.com/api/docs-mcp"
+    }
+  }
+}

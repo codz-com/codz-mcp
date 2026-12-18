@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.codz/docs-mcp",
+  "title": "Codz Docs",
+  "description": "Search and read Codz documentation, pricing plans, and changelog without authentication.",
+  "version": "1.0.0",
+  "websiteUrl": "https://codz.com/docs",
+  "repository": {
+    "url": "https://github.com/codz-com/codz-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://codz.com/api/docs-mcp"
+    }
+  ]
+}

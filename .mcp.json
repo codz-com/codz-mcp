@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "codz": {
+      "url": "https://codz.com/api/mcp"
+    },
+    "codz-docs": {
+      "url": "https://codz.com/api/docs-mcp"
+    }
+  }
+}
