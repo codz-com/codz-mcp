@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://codz.com/mcp">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codz-com/codz-mcp/main/.github/assets/readme-dark.webp">
+      <img src="https://raw.githubusercontent.com/codz-com/codz-mcp/main/.github/assets/readme-light.webp" width="880" alt="A round plug lying in a coil of its own lead. Its two metal contacts are the Codz mark. Round the rim it reads https://codz.com/api/mcp, Streamable HTTP, OAuth 2.1.">
+    </picture>
+  </a>
+</p>
+
 # Codz MCP Servers
 
 Official Model Context Protocol (MCP) registry manifests, agent plugin config, and setup guide for [Codz](https://codz.com).
